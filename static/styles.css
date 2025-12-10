@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+}
+
+
+.form-container {
+    width: 60%;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(130, 130, 179);
+}
+
+
+
+/* Chat Styles */
+.room-container {
+    border: black solid 2px;
+    height: 90vh;
+    width: 80vw;
+    border-radius: 10px;
+    background-color: rgb(148, 146, 146);
+    flex-direction: column;
+    align-items: stretch;
+
+    display: flex;
+}
+
+.welcome-heading {
+    justify-self: center;
+    align-self: center;
+    /*margin-left: 200px;*/
+    font-family: sans-serif;
+    font-style: unset;
+    font-display: fallback;
+    color: rgb(70, 69, 69);
+}
+
+.messages {
+    overflow: scroll;
+    flex: 1;
+}
+
+.message-form {
+    height: 35px;
+    display: flex;
+    gap: 10px;
+
+}
+
+#message-input {
+   width: 90%;
+   background: rgb(175, 172, 172);
+}
+
+.message-btn {
+    width: 10%;
+    background: rgb(145, 145, 145);
+    border-radius: 5px;
+    color: #fff;
+}
+
+.message-btn:hover {
+    background: rgb(43, 42, 42);
+}
+
+/* JS Elements Styles */
+
+/* Notification messages */
+.notification-my-message {
+    padding: 5px;
+    width: fit-content;
+    font-size: 10px;
+    background-color: rgb(43, 40, 40);
+    border-radius: 10px;
+    margin-bottom: 6px;
+    margin-left: 10px;
+    color: #fff;
+}
+
+.notification-foreign-message {
+    padding: 5px;
+    margin-left: 66em;
+    font-size: 10px;
+    width: fit-content;
+    background-color: rgb(238, 231, 231);
+    border-radius: 10px;
+    margin-bottom: 6px;
+    color: #000;
+}
+
+
+/* Speech Bubbles*/
+.speech-my-message-bubble {
+    padding: 5px;
+    width: fit-content;
+    background-color: rgb(32, 31, 31);
+    border-radius: 10px;
+    margin-bottom: 6px;
+    margin-left: 10px;
+    color: #fff;
+}
+.speech-foreign-message-bubble {
+    padding: 5px;
+    margin-left: 66em;
+    width: fit-content;
+    background-color: rgb(238, 231, 231);
+    border-radius: 10px;
+    margin-bottom: 6px;
+    color: #000;
+}
+
+.sub-text {
+    font-size: 10px;
+}
+
