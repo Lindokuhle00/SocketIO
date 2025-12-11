@@ -51,7 +51,7 @@ body {
 }
 
 .messages {
-    overflow: scroll;
+    overflow-y: scroll;
     flex: 1;
 }
 
@@ -78,6 +78,48 @@ body {
     background: rgb(43, 42, 42);
 }
 
+/* Media Query */
+@media (max-width: 670px) {
+   .room-container {
+        width: 100vw;
+        height: 100vh;
+        border-radius: 0;
+    }
+
+    .messages {
+        padding: 6px;
+    }
+
+    .speech-my-message-bubble {
+        margin-left: -5px;
+    }
+
+    .speech-foreign-message-bubble {
+        margin-left: auto !important;  /* Push to right */
+        margin-right: 0 !important;
+    }
+
+
+    .message-form {
+        padding: 8px;
+        gap: 8px;
+    }
+
+    #message-input {
+        flex: 1;
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    .message-btn {
+        font-size: 1rem;
+        padding: 10px 16px;
+    }
+}
+
+
+
+
 /* JS Elements Styles */
 
 /* Notification messages */
@@ -88,13 +130,14 @@ body {
     background-color: rgb(43, 40, 40);
     border-radius: 10px;
     margin-bottom: 6px;
-    margin-left: 10px;
+    margin-left: 20px;
     color: #fff;
 }
 
 .notification-foreign-message {
     padding: 5px;
-    margin-left: 66em;
+    /* margin-left: 66em; */
+    margin-left: 60em;
     font-size: 10px;
     width: fit-content;
     background-color: rgb(238, 231, 231);
@@ -111,12 +154,12 @@ body {
     background-color: rgb(32, 31, 31);
     border-radius: 10px;
     margin-bottom: 6px;
-    margin-left: 10px;
+    margin-left: 20px;
     color: #fff;
 }
 .speech-foreign-message-bubble {
     padding: 5px;
-    margin-left: 66em;
+    margin-left: 60em;
     width: fit-content;
     background-color: rgb(238, 231, 231);
     border-radius: 10px;
