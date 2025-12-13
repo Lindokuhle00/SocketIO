@@ -1,3 +1,8 @@
+:root {
+    --primary-color: rgba(8, 0, 0, 0.801);
+    --buttons-color: rgba(59, 55, 55, 0.295);
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -23,7 +28,7 @@ body {
 
     align-items: center;
     /*justify-content: center;*/
-    background-color: rgba(8, 0, 0, 0.801);
+    background-color: var(--primary-color);
     padding: 20px;
 }
 
@@ -61,7 +66,7 @@ body {
     height: 30px;
     margin-left: 30px;
     border-radius: 7px;
-    background-color: rgba(59, 55, 55, 0.295);
+    background-color: var(--buttons-color);
     color: #fff;
 }
 
@@ -80,7 +85,7 @@ body {
     height: 90vh;
     width: 80vw;
     border-radius: 10px;
-    background-color: rgb(148, 146, 146);
+    background-color: var(--primary-color);
     flex-direction: column;
     align-items: stretch;
 
@@ -111,22 +116,67 @@ body {
 
 #message-input {
    width: 90%;
-   background: rgb(175, 172, 172);
+   background: rgb(228, 225, 225);
+   border: none;
 }
 
 .message-btn {
     width: 10%;
-    background: rgb(145, 145, 145);
+    background: var(--buttons-color);
     border-radius: 5px;
     color: #fff;
+    border: #fff 2px solid;
 }
 
+
+
 .message-btn:hover {
-    background: rgb(43, 42, 42);
+    opacity: 10%;
+    color: #fff;
 }
 
 /* Media Query */
 @media (max-width: 670px) {
+    /* Home styles */
+    .enter-chat-room-form {
+        display: flex;
+        gap: 20px;
+        height: 70vh;
+        margin-top: -20px;
+    }
+    .name-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0px;
+        height: 60px;
+    }
+
+    .name-input {
+        height: 70px;
+    }
+
+    .room-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0px;
+        height: 60px;
+    }
+
+    .room-input {
+        height: 60px;
+    }
+
+    .enter-button {
+        width: 65%;
+        height: 38px;
+        margin-left: 50px;
+    }
+
+    /*Chat Styles */
    .room-container {
         width: 100vw;
         height: 100vh;
