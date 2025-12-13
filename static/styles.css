@@ -103,6 +103,9 @@ body {
     .message-form {
         padding: 8px;
         gap: 8px;
+        margin-bottom: 10px;
+        height: 50px;
+
     }
 
     #message-input {
@@ -113,11 +116,13 @@ body {
 
     .message-btn {
         font-size: 1rem;
-        padding: 10px 16px;
+        width: 26%;
+    }
+
+    .message-btn:hover {
+        background: rgb(43, 42, 42);
     }
 }
-
-
 
 
 /* JS Elements Styles */
@@ -157,6 +162,8 @@ body {
     margin-left: 20px;
     color: #fff;
 }
+
+
 .speech-foreign-message-bubble {
     padding: 5px;
     margin-left: 60em;
@@ -166,6 +173,7 @@ body {
     margin-bottom: 6px;
     color: #000;
 }
+
 
 .sub-text {
     font-size: 10px;

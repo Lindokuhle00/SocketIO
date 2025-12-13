@@ -3,7 +3,7 @@ from flask_socketio import SocketIO, join_room, leave_room
 import database
 
 app = Flask(__name__)
-socketio = SocketIO(app)
+socketio = SocketIO(app, cors_allowed_origins="*")
 app.config["SECRET_KEY"] = "xcvdkfnkjikjpserr"
 
 
@@ -53,4 +53,4 @@ def handle_send_message(data):
 
 
 if __name__ == "__main__":
-    socketio.run(app, host="0.0.0.0", debug=True)
+    socketio.run(app, host="0.0.0.0", port=5000, debug=True)
