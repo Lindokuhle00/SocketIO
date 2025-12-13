@@ -16,9 +16,9 @@ def home():
         btn = request.form.get("btn", False)
 
         if btn != False and not name:
-            return render_template("home.html", error="Please enter your name!")
+            return render_template("home.html", error="Please enter your name!", name=name, room=room)
         if btn != False and not room:
-            return render_template("home.html", error="Please enter room!")
+            return render_template("home.html", error="Please enter room!", name=name, room=room)
         
         session["name"] = name
         session["room"] = room

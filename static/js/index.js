@@ -7,7 +7,7 @@ let hours = time.getHours();
 let minutes = time.getMinutes();
 
 // ngrok http 5000    ---running an ngrok server
-let socketio = io("https://nonadapting-larhonda-criminologically.ngrok-free.dev");
+let socketio = io("http://127.0.0.1:5000");
 
 console.log(name)
 

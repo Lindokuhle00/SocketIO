@@ -19,13 +19,60 @@ body {
     display: flex;
     flex-direction: column;
     gap: 15px;
+    border-radius: 5px;
 
     align-items: center;
-    justify-content: center;
-    background-color: rgb(130, 130, 179);
+    /*justify-content: center;*/
+    background-color: rgba(8, 0, 0, 0.801);
+    padding: 20px;
 }
 
+.heading {
+    color: antiquewhite;
+    margin-bottom: 100px;
 
+}
+
+.enter-chat-room-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.name-wrapper {
+    display: flex;
+    width: 300px;
+    height: 30px;
+    color: #fff;
+    font-size: 20px;
+    gap: 10px;
+}
+.room-wrapper {
+    display: flex;
+    width: 300px;
+    height: 30px;
+    color: #fff;
+    font-size: 20px;
+    gap: 10px;
+}
+
+.enter-button {
+    width: 80%;
+    height: 30px;
+    margin-left: 30px;
+    border-radius: 7px;
+    background-color: rgba(59, 55, 55, 0.295);
+    color: #fff;
+}
+
+.enter-button:hover {
+    opacity: 50%;
+}
+
+.enter-button:active {
+    background: #000;
+    color: #fff;
+}
 
 /* Chat Styles */
 .room-container {
@@ -47,7 +94,7 @@ body {
     font-family: sans-serif;
     font-style: unset;
     font-display: fallback;
-    color: rgb(70, 69, 69);
+    color: rgba(170, 166, 166, 0);
 }
 
 .messages {
@@ -138,6 +185,7 @@ body {
     margin-left: 20px;
     color: #fff;
 }
+
 
 .notification-foreign-message {
     padding: 5px;
